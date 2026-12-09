@@ -1,8 +1,3 @@
-/**
- * employees.js
- * Pure business logic for Employee CRUD operations, ID generation,
- * form validation, search/filtering/sorting/pagination, and dashboard metrics.
- */
 (function (global) {
   "use strict";
 
@@ -260,7 +255,6 @@
     var pageSize = Math.max(1, Number(options.pageSize) || 6);
     var requestedPage = Math.max(1, Number(options.page) || 1);
 
-    // 1. Search & Filter
     var filtered = employees.filter(function (emp) {
       var matchesSearch =
         !search ||
@@ -274,8 +268,6 @@
 
       return matchesSearch && matchesDepartment && matchesStatus;
     });
-
-    // 2. Sort
     var sorted = filtered.slice().sort(function (a, b) {
       switch (sortBy) {
         case "name-desc":
@@ -293,8 +285,6 @@
           return a.fullName.localeCompare(b.fullName);
       }
     });
-
-    // 3. Paginate
     var totalFiltered = sorted.length;
     var totalPages = Math.max(1, Math.ceil(totalFiltered / pageSize));
     var currentPage = Math.min(requestedPage, totalPages);
