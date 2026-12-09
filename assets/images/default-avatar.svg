@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Default employee avatar">
+  <defs>
+    <linearGradient id="avatarBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#c7d2fe" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#avatarBg)" />
+  <circle cx="60" cy="46" r="20" fill="#4f46e5" opacity="0.85" />
+  <path d="M24 104c4-20 19-30 36-30s32 10 36 30" fill="#4f46e5" opacity="0.85" />
+</svg>
