@@ -274,8 +274,6 @@
 
           </div>
         </section>
-
-        <!-- Employee Management Directory Section -->
         <section id="employeesSection" class="panel employees-panel" aria-labelledby="directoryHeading">
           <div class="panel-header">
             <div>
@@ -291,8 +289,6 @@
               </select>
             </div>
           </div>
-
-          <!-- Search & Filter Toolbar -->
           <div class="toolbar" role="search" aria-label="Employee search and filters">
             <div class="search-field">
               <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
@@ -339,16 +335,12 @@
               </button>
             </div>
           </div>
-
-          <!-- Loading Skeleton State -->
           <div id="tableLoadingState" class="loading-state" aria-live="polite" hidden>
             <div class="skeleton-row"></div>
             <div class="skeleton-row"></div>
             <div class="skeleton-row"></div>
             <div class="skeleton-row"></div>
           </div>
-
-          <!-- Empty State -->
           <div id="tableEmptyState" class="empty-state" hidden>
             <div class="empty-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.75"
@@ -365,8 +357,6 @@
               <button id="emptyAddEmployeeBtn" type="button" class="btn btn-primary">Add Employee</button>
             </div>
           </div>
-
-          <!-- Employee Data Table -->
           <div id="tableContainer" class="table-responsive">
             <table class="employee-table" aria-describedby="directoryHeading">
               <thead>
@@ -398,16 +388,13 @@
                 </tr>
               </thead>
               <tbody id="employeeTableBody">
-                <!-- Populated dynamically by ui.js -->
               </tbody>
             </table>
           </div>
-
-          <!-- Pagination Footer -->
           <div id="paginationFooter" class="pagination-footer">
             <p id="paginationSummary" class="pagination-summary">Showing 0 of 0 employees</p>
             <nav id="paginationControls" class="pagination-controls" aria-label="Employee table pagination">
-              <!-- Populated dynamically by ui.js -->
+
             </nav>
           </div>
         </section>
@@ -558,7 +545,7 @@
         </button>
       </div>
       <div id="detailsModalBody" class="details-body">
-        <!-- Populated dynamically by ui.js -->
+
       </div>
       <div class="modal-footer">
         <button id="detailsDeleteBtn" type="button" class="btn btn-danger-outline">Delete</button>
@@ -570,7 +557,6 @@
     </div>
   </div>
 
-  <!-- Confirmation Dialog Modal -->
   <div id="confirmModal" class="modal-backdrop" role="alertdialog" aria-modal="true" aria-labelledby="confirmModalTitle"
     aria-describedby="confirmModalMessage" hidden>
     <div class="modal-dialog modal-sm">
