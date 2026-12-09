@@ -1,8 +1,4 @@
-/**
- * ui.js
- * Handles all DOM manipulation, rendering of stats, charts, table rows,
- * pagination, modals, validation feedback, and toast notifications.
- */
+
 (function (global) {
   "use strict";
 
@@ -357,15 +353,12 @@
     queryResult.items.forEach(function (emp) {
       var tr = document.createElement("tr");
 
-      // ID cell
       var idTd = document.createElement("td");
       var idBadge = document.createElement("span");
       idBadge.className = "emp-id-badge";
       idBadge.textContent = emp.id;
       idTd.appendChild(idBadge);
       tr.appendChild(idTd);
-
-      // Name + avatar + phone cell
       var nameTd = document.createElement("td");
       var identity = document.createElement("div");
       identity.className = "emp-identity";
@@ -392,7 +385,6 @@
       nameTd.appendChild(identity);
       tr.appendChild(nameTd);
 
-      // Department
       var deptTd = document.createElement("td");
       var deptPill = document.createElement("span");
       deptPill.className = "dept-pill";
@@ -400,23 +392,19 @@
       deptTd.appendChild(deptPill);
       tr.appendChild(deptTd);
 
-      // Position
       var posTd = document.createElement("td");
       posTd.textContent = emp.position;
       tr.appendChild(posTd);
 
-      // Email
       var emailTd = document.createElement("td");
       emailTd.className = "emp-email";
       emailTd.textContent = emp.email;
       tr.appendChild(emailTd);
 
-      // Salary
       var salaryTd = document.createElement("td");
       salaryTd.textContent = formatCurrency(emp.salary);
       tr.appendChild(salaryTd);
 
-      // Status
       var statusTd = document.createElement("td");
       var statusBadge = document.createElement("span");
       statusBadge.className =
@@ -425,12 +413,10 @@
       statusTd.appendChild(statusBadge);
       tr.appendChild(statusTd);
 
-      // Hire Date
       var dateTd = document.createElement("td");
       dateTd.textContent = formatDate(emp.hireDate);
       tr.appendChild(dateTd);
 
-      // Actions
       var actionsTd = document.createElement("td");
       actionsTd.className = "text-right";
       var actionsWrap = document.createElement("div");
