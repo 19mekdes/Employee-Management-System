@@ -1,8 +1,3 @@
-/**
- * storage.js
- * Handles all Local Storage persistence, safe JSON parsing,
- * schema normalization, and initial demo employee data.
- */
 (function (global) {
   "use strict";
 
@@ -264,7 +259,6 @@
           return item !== null;
         });
 
-      // If non-empty stored data had only invalid records, recover cleanly to demo data
       if (parsed.length > 0 && normalized.length === 0) {
         throw new Error("Stored employee records failed validation.");
       }
