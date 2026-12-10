@@ -150,9 +150,7 @@
     });
   }
 
-  /**
-   * Opens confirmation modal before resetting Local Storage to initial demo data.
-   */
+
   function handleRequestResetDemo() {
     state.pendingConfirmAction = function () {
       UI.setLoadingState(true);
@@ -173,9 +171,7 @@
     });
   }
 
-  /**
-   * Resets search, filter, sort, and pagination controls to defaults.
-   */
+
   function resetFiltersState() {
     state.search = "";
     state.department = "all";
@@ -264,7 +260,6 @@
       return;
     }
 
-    // Keep uploaded images lightweight for browser Local Storage limits
     if (file.size > 500 * 1024) {
       UI.showToast("Image Too Large", "Please choose an image smaller than 500 KB.", "warning");
       event.target.value = "";
@@ -299,9 +294,6 @@
     renderApplication();
   }
 
-  /**
-   * Binds all DOM event listeners for navigation, filters, modals, and keyboard shortcuts.
-   */
   function bindEvents() {
     // Sidebar navigation
     var navButtons = document.querySelectorAll(".nav-link[data-view]");
@@ -321,7 +313,6 @@
       UI.toggleMobileSidebar(false);
     });
 
-    // Mobile sidebar drawer
     document.getElementById("openSidebarBtn").addEventListener("click", function () {
       UI.toggleMobileSidebar(true);
     });
@@ -331,8 +322,6 @@
     document.getElementById("sidebarBackdrop").addEventListener("click", function () {
       UI.toggleMobileSidebar(false);
     });
-
-    // Primary Add & Reset buttons
     document.getElementById("addEmployeeBtn").addEventListener("click", handleOpenAddModal);
     document.getElementById("sidebarAddBtn").addEventListener("click", function () {
       UI.toggleMobileSidebar(false);
@@ -346,7 +335,6 @@
       handleRequestResetDemo();
     });
 
-    // Search, Filter, Sort, Page Size
     document.getElementById("searchInput").addEventListener("input", function (event) {
       state.search = event.target.value;
       state.page = 1;
