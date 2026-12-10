@@ -292,9 +292,6 @@ button {
   z-index: 90;
 }
 
-/* ==========================================================================
-   Main Wrapper & Topbar
-   ========================================================================== */
 .main-wrapper {
   flex: 1;
   margin-left: var(--sidebar-width);
@@ -364,9 +361,6 @@ button {
   background-color: var(--color-surface);
 }
 
-/* ==========================================================================
-   Buttons & Controls
-   ========================================================================== */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -471,9 +465,6 @@ button {
   display: none;
 }
 
-/* ==========================================================================
-   KPI Cards & Panels
-   ========================================================================== */
 .dashboard-section {
   display: flex;
   flex-direction: column;
@@ -615,9 +606,6 @@ button {
   color: var(--color-primary);
 }
 
-/* ==========================================================================
-   Department Distribution Chart (Pure CSS3 + Vanilla JS)
-   ========================================================================== */
 .chart-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

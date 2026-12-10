@@ -1,8 +1,4 @@
-/**
- * app.js
- * Main application controller connecting Local Storage (EMSStorage),
- * business logic (EMSEmployees), and DOM rendering (EMSUI).
- */
+
 (function (global) {
   "use strict";
 
@@ -22,10 +18,6 @@
     pendingConfirmAction: null
   };
 
-  /**
-   * Re-renders dashboard metrics, department chart, department overview,
-   * employee table, and pagination controls from the current state.
-   */
   function renderApplication() {
     var stats = Employees.calculateDashboardStats(state.employees);
     UI.renderStats(stats);
