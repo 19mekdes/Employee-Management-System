@@ -604,9 +604,7 @@
     openBtn.setAttribute("aria-expanded", String(isOpen));
   }
 
-  /**
-   * Clears validation errors inside the employee form.
-   */
+
   function clearValidationErrors() {
     var fields = [
       "fullName",
@@ -746,9 +744,6 @@
     fullNameInput.focus();
   }
 
-  /**
-   * Closes the Add/Edit Employee modal.
-   */
   function closeEmployeeModal() {
     document.getElementById("employeeModal").hidden = true;
     if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
@@ -830,9 +825,6 @@
     document.getElementById("detailsCloseBtn").focus();
   }
 
-  /**
-   * Closes the Employee Details modal.
-   */
   function closeDetailsModal() {
     document.getElementById("detailsModal").hidden = true;
     if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
@@ -856,9 +848,6 @@
     document.getElementById("cancelConfirmBtn").focus();
   }
 
-  /**
-   * Closes the confirmation dialog modal.
-   */
   function closeConfirmModal() {
     document.getElementById("confirmModal").hidden = true;
     if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {

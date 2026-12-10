@@ -375,7 +375,6 @@
       renderApplication();
     });
 
-    // Sortable table headers
     var sortHeaders = document.querySelectorAll(".th-sort-btn");
     sortHeaders.forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -383,7 +382,6 @@
       });
     });
 
-    // Employee Form & Modal controls
     document.getElementById("employeeForm").addEventListener("submit", handleEmployeeFormSubmit);
     document.getElementById("closeEmployeeModalBtn").addEventListener("click", UI.closeEmployeeModal);
     document.getElementById("cancelEmployeeModalBtn").addEventListener("click", UI.closeEmployeeModal);
