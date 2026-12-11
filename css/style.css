@@ -1126,9 +1126,6 @@ button {
   cursor: not-allowed;
 }
 
-/* ==========================================================================
-   Modals & Forms
-   ========================================================================== */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1300,7 +1297,7 @@ button {
   margin-left: auto;
 }
 
-/* Details Modal Body */
+
 .details-body {
   padding: 22px 24px;
   overflow-y: auto;
@@ -1387,9 +1384,7 @@ button {
   line-height: 1.55;
 }
 
-/* ==========================================================================
-   Toast Notifications
-   ========================================================================== */
+
 .toast-container {
   position: fixed;
   right: 20px;
@@ -1476,9 +1471,7 @@ button {
   color: var(--color-text);
 }
 
-/* ==========================================================================
-   Responsive Breakpoints (Tablet & Mobile)
-   ========================================================================== */
+
 @media (max-width: 1023px) {
   .mobile-only {
     display: inline-flex;
