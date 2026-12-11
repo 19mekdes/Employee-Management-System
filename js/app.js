@@ -416,7 +416,7 @@
       }
     });
 
-    // Confirmation modal controls
+
     document.getElementById("closeConfirmModalBtn").addEventListener("click", function () {
       state.pendingConfirmAction = null;
       UI.closeConfirmModal();
@@ -434,7 +434,7 @@
       }
     });
 
-    // Backdrop clicks & Escape key closing for accessible modals
+
     var modals = [
       { id: "employeeModal", close: UI.closeEmployeeModal },
       { id: "detailsModal", close: UI.closeDetailsModal },
@@ -473,9 +473,7 @@
     });
   }
 
-  /**
-   * Initializes the application on DOM ready.
-   */
+
   function init() {
     UI.populateDepartmentSelects(Storage.DEPARTMENTS);
     UI.setActiveView(state.activeView);
